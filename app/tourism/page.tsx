@@ -42,7 +42,7 @@ export default function TourismPage() {
           className="absolute inset-0"
         >
           <img
-            src="/images/tourism-overview-hero.jpg"
+            src="/images/tourism-overview-hero.webp"
             alt="Curated travel experiences in the Aegean and Bodrum — Kollektiv26"
             className="w-full h-full object-cover"
           />
@@ -130,7 +130,7 @@ export default function TourismPage() {
               style={{ height: 'clamp(280px, 52vw, 500px)' }}
             >
               <img
-                src="/images/kap%202.png"
+                src="/images/kap%202.webp"
                 alt="Private concierge services and bespoke itineraries — Kollektiv26 Tourism"
                 className="w-full h-full object-cover"
               />
@@ -211,7 +211,7 @@ export default function TourismPage() {
             >
               <div className="overflow-hidden rounded-sm" style={{ height: 'clamp(360px, 50vw, 620px)' }}>
                 <img
-                  src="/images/mimari%20g%C3%B6rsel.jpg"
+                  src="/images/mimari%20g%C3%B6rsel.webp"
                   alt="Cultural access and private network across Istanbul and the Aegean"
                   className="w-full h-full object-cover"
                 />
@@ -263,7 +263,7 @@ export default function TourismPage() {
               style={{ aspectRatio: '4/3' }}
             >
               <img
-                src="/images/tourism-approach-intent-editorial.png"
+                src="/images/tourism-approach-intent-editorial.webp"
                 alt="Thoughtful travel design — Kollektiv26 Tourism &amp; Concierge approach"
                 className="w-full h-full object-cover"
               />

@@ -20,42 +20,42 @@ export default function ConciergePage() {
       num: '01',
       title: t.tourismConcierge.s1Title,
       body: t.tourismConcierge.s1Body,
-      image: '/images/concierge-helicopter-transfers.png',
+      image: '/images/concierge-helicopter-transfers.webp',
       tag: t.tourismConcierge.s1Tag,
     },
     {
       num: '02',
       title: t.tourismConcierge.s2Title,
       body: t.tourismConcierge.s2Body,
-      image: '/images/Luxury%20Jet%20Interior.jpg',
+      image: '/images/Luxury%20Jet%20Interior.webp',
       tag: t.tourismConcierge.s2Tag,
     },
     {
       num: '03',
       title: t.tourismConcierge.s3Title,
       body: t.tourismConcierge.s3Body,
-      image: '/images/Aegean%20Boat%20Experience.png',
+      image: '/images/Aegean%20Boat%20Experience.webp',
       tag: t.tourismConcierge.s3Tag,
     },
     {
       num: '04',
       title: t.tourismConcierge.s4Title,
       body: t.tourismConcierge.s4Body,
-      image: '/images/Luxury%20Villa%20Image.png',
+      image: '/images/Luxury%20Villa%20Image.webp',
       tag: t.tourismConcierge.s4Tag,
     },
     {
       num: '05',
       title: t.tourismConcierge.s5Title,
       body: t.tourismConcierge.s5Body,
-      image: '/images/concierge-ground-transportation.png',
+      image: '/images/concierge-ground-transportation.webp',
       tag: t.tourismConcierge.s5Tag,
     },
     {
       num: '06',
       title: t.tourismConcierge.s6Title,
       body: t.tourismConcierge.s6Body,
-      image: '/images/dining%20bodrum.png',
+      image: '/images/dining%20bodrum.webp',
       tag: t.tourismConcierge.s6Tag,
     },
   ]
@@ -126,7 +126,7 @@ export default function ConciergePage() {
               style={{ height: 'clamp(240px, 48vw, 560px)' }}
             >
               <img
-                src="/images/concierge%201.png"
+                src="/images/concierge%201.webp"
                 alt="Concierge experience"
                 className="w-full h-full object-cover"
               />
@@ -215,7 +215,7 @@ export default function ConciergePage() {
               </p>
               <div className="overflow-hidden rounded-sm" style={{ height: 'clamp(220px, 22vw, 300px)' }}>
                 <img
-                  src="/images/gathering.png"
+                  src="/images/gathering.webp"
                   alt="A curated journey"
                   className="w-full h-full object-cover"
                 />

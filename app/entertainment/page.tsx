@@ -52,7 +52,7 @@ export default function EntertainmentPage() {
           loop
           playsInline
           preload="auto"
-          poster="/images/entertainment%20background.jpg"
+          poster="/images/entertainment%20background.webp"
           aria-hidden="true"
         >
           <source src="/images/entertainment-video.mp4" type="video/mp4" />
@@ -237,7 +237,7 @@ export default function EntertainmentPage() {
                 {/* DJ konsol görseli */}
                 <div className="relative overflow-hidden" style={{ minHeight: '180px' }}>
                   <img
-                    src="/images/05-entertainment-dj-console-fragment-01.jpg.png"
+                    src="/images/05-entertainment-dj-console-fragment-01.jpg.webp"
                     alt=""
                     aria-hidden="true"
                     className="w-full h-full object-cover"
@@ -305,7 +305,7 @@ export default function EntertainmentPage() {
 
                 <div className="col-span-4 relative overflow-hidden">
                   <img
-                    src="/images/13-entertainment-venue-flow-corridor.jpg.png"
+                    src="/images/13-entertainment-venue-flow-corridor.jpg.webp"
                     alt=""
                     aria-hidden="true"
                     className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"

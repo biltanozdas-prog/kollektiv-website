@@ -14,21 +14,21 @@ export default function AboutPage() {
       body: t.about.card1Desc,
       href: '/tourism',
       linkLabel: t.about.card1Cta,
-      image: '/images/concierge%201.png',
+      image: '/images/concierge%201.webp',
     },
     {
       label: t.about.card2Label,
       body: t.about.card2Desc,
       href: '/entertainment',
       linkLabel: t.about.card2Cta,
-      image: '/images/12-entertainment-venue-hero-vertical.jpg.png',
+      image: '/images/12-entertainment-venue-hero-vertical.jpg.webp',
     },
     {
       label: t.about.card3Label,
       body: t.about.card3Desc,
       href: '/innovation',
       linkLabel: t.about.card3Cta,
-      image: '/images/07-entertainment-system-diagram.jpg.png',
+      image: '/images/07-entertainment-system-diagram.jpg.webp',
     },
   ]
 
@@ -87,7 +87,7 @@ export default function AboutPage() {
             >
               <div className="overflow-hidden" style={{ height: 'clamp(400px, 55vh, 680px)' }}>
                 <img
-                  src="/images/Editorial%20Support%20Image.png"
+                  src="/images/Editorial%20Support%20Image.webp"
                   alt="Kollektiv26 — Contemporary cultural platform founded in Istanbul"
                   className="w-full h-full object-cover"
                 />
@@ -197,7 +197,7 @@ export default function AboutPage() {
               style={{ height: 'clamp(420px, 60vh, 720px)' }}
             >
               <img
-                src="/images/Editorial%20Image%20Concept.png"
+                src="/images/Editorial%20Image%20Concept.webp"
                 alt="Kollektiv26 philosophy — culture, curation and context in Istanbul"
                 className="w-full h-full object-cover grayscale contrast-110"
               />

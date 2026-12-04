@@ -37,7 +37,7 @@ export default function EventsPage() {
         style={{ minHeight: 'calc(100vh + 108px)', marginTop: '-108px' }}
       >
         <img
-          src="/images/01-entertainment-venue-hero-wide.jpg.png"
+          src="/images/01-entertainment-venue-hero-wide.jpg.webp"
           alt="" aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover"
           style={{ opacity: 0.50, filter: 'grayscale(50%) contrast(1.15)' }}
@@ -279,7 +279,7 @@ export default function EventsPage() {
 
           <div className="lg:col-span-7 relative min-h-[300px] overflow-hidden">
             <img
-              src="/images/12-entertainment-venue-hero-vertical.jpg.png"
+              src="/images/12-entertainment-venue-hero-vertical.jpg.webp"
               alt="" aria-hidden="true"
               className="absolute inset-0 w-full h-full object-cover"
               style={{ filter: 'grayscale(55%) contrast(1.1)' }}

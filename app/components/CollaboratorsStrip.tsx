@@ -6,14 +6,14 @@ type Logo = {
 }
 
 const logos: Logo[] = [
-  { src: '/images/partners/Opa logo png.png',         alt: 'Opa' },
-  { src: '/images/partners/daze logo.png',            alt: 'Daze' },
-  { src: '/images/partners/ils logo.png',             alt: 'ILS Publishing' },
-  { src: '/images/partners/toranaga.png',             alt: 'Toranaga' },
-  { src: '/images/partners/villa residance.png',      alt: 'Villa Residence' },
-  { src: '/images/partners/rise.png',                 alt: 'Rise' },
-  { src: '/images/partners/vogue otel supreme.png',   alt: 'Vogue Hotel Supreme' },
-  { src: '/images/partners/el papi logo.png',         alt: 'El Papi' },
+  { src: '/images/partners/Opa logo png.webp',         alt: 'Opa' },
+  { src: '/images/partners/daze logo.webp',            alt: 'Daze' },
+  { src: '/images/partners/ils logo.webp',             alt: 'ILS Publishing' },
+  { src: '/images/partners/toranaga.webp',             alt: 'Toranaga' },
+  { src: '/images/partners/villa residance.webp',      alt: 'Villa Residence' },
+  { src: '/images/partners/rise.webp',                 alt: 'Rise' },
+  { src: '/images/partners/vogue otel supreme.webp',   alt: 'Vogue Hotel Supreme' },
+  { src: '/images/partners/el papi logo.webp',         alt: 'El Papi' },
 ]
 
 export default function CollaboratorsStrip() {

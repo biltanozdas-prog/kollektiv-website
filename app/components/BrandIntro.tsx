@@ -65,7 +65,7 @@ export default function BrandIntro() {
               style={{ height: 'clamp(300px, 55vh, 500px)' }}
             >
               <img
-                src="/images/editorial%20support%20image%202.png"
+                src="/images/editorial%20support%20image%202.webp"
                 alt="Kollektiv 26 — editorial"
                 className="w-full h-full object-cover"
               />

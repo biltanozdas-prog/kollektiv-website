@@ -91,7 +91,7 @@ export default function TwoWorldsSplit() {
           style={{ minHeight: '92vh', background: 'linear-gradient(160deg, #ede4d8 0%, #d8ccbb 45%, #c8b8a2 100%)' }}
         >
           <img
-            src="/images/VIP%20Hospitality%20Experience.png"
+            src="/images/VIP%20Hospitality%20Experience.webp"
             alt="Aegean coast — Tourism & Concierge"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -140,7 +140,7 @@ export default function TwoWorldsSplit() {
           style={{ minHeight: '90vh', background: 'linear-gradient(145deg, #111 0%, #0a0a0a 60%, #050505 100%)' }}
         >
           <img
-            src="/images/13-entertainment-venue-flow-corridor.jpg.png"
+            src="/images/13-entertainment-venue-flow-corridor.jpg.webp"
             alt="Entertainment — Live performance"
             className="absolute inset-0 w-full h-full object-cover"
           />

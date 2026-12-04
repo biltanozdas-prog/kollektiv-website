@@ -37,7 +37,7 @@ export default function VenuesPage() {
         style={{ minHeight: 'calc(100vh + 108px)', marginTop: '-108px' }}
       >
         <img
-          src="/images/13-entertainment-venue-flow-corridor.jpg.png"
+          src="/images/13-entertainment-venue-flow-corridor.jpg.webp"
           alt="" aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover"
           style={{ opacity: 0.45, filter: 'grayscale(60%) contrast(1.1)' }}
@@ -295,7 +295,7 @@ export default function VenuesPage() {
 
           <div className="lg:col-span-8 relative min-h-[280px] overflow-hidden">
             <img
-              src="/images/04-entertainment-venues-card.jpg.png"
+              src="/images/04-entertainment-venues-card.jpg.webp"
               alt="" aria-hidden="true"
               className="absolute inset-0 w-full h-full object-cover"
               style={{ filter: 'grayscale(50%) contrast(1.1)' }}

@@ -12,7 +12,7 @@ export default function ApproachPage() {
       num: t.tourismApproach.stage1Num,
       title: t.tourismApproach.stage1Title,
       body: t.tourismApproach.stage1Body,
-      image: '/images/approach-stage-01-intent.png',
+      image: '/images/approach-stage-01-intent.webp',
       imageAlt: 'Stage 01 — Intent',
       textLeft: true,
     },
@@ -20,7 +20,7 @@ export default function ApproachPage() {
       num: t.tourismApproach.stage2Num,
       title: t.tourismApproach.stage2Title,
       body: t.tourismApproach.stage2Body,
-      image: '/images/approach-stage-02-unplanned.png',
+      image: '/images/approach-stage-02-unplanned.webp',
       imageAlt: 'Stage 02 — Unplanned',
       textLeft: false,
     },
@@ -28,7 +28,7 @@ export default function ApproachPage() {
       num: t.tourismApproach.stage3Num,
       title: t.tourismApproach.stage3Title,
       body: t.tourismApproach.stage3Body,
-      image: '/images/approach-stage-03-local-knowledge.png',
+      image: '/images/approach-stage-03-local-knowledge.webp',
       imageAlt: 'Stage 03 — Local Knowledge',
       textLeft: true,
     },
@@ -36,7 +36,7 @@ export default function ApproachPage() {
       num: t.tourismApproach.stage4Num,
       title: t.tourismApproach.stage4Title,
       body: t.tourismApproach.stage4Body,
-      image: '/images/approach-stage-04-movement.png',
+      image: '/images/approach-stage-04-movement.webp',
       imageAlt: 'Stage 04 — Movement',
       textLeft: false,
     },
@@ -44,7 +44,7 @@ export default function ApproachPage() {
       num: t.tourismApproach.stage5Num,
       title: t.tourismApproach.stage5Title,
       body: t.tourismApproach.stage5Body,
-      image: '/images/approach-stage-05-adaptable.png',
+      image: '/images/approach-stage-05-adaptable.webp',
       imageAlt: 'Stage 05 — Adaptable',
       textLeft: true,
     },
@@ -115,7 +115,7 @@ export default function ApproachPage() {
             >
               <div className="overflow-hidden rounded-sm" style={{ height: 'clamp(360px, 48vh, 560px)' }}>
                 <img
-                  src="/images/Otel%20Katalo%C4%9Fu.jpg"
+                  src="/images/Otel%20Katalo%C4%9Fu.webp"
                   alt="Travel with intention"
                   className="w-full h-full object-cover"
                 />

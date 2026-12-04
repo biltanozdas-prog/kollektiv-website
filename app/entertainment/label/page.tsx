@@ -44,7 +44,7 @@ export default function LabelPage() {
         style={{ minHeight: 'calc(100vh + 108px)', marginTop: '-108px' }}
       >
         <img
-          src="/images/09-entertainment-black-system-panel.jpg.png"
+          src="/images/09-entertainment-black-system-panel.jpg.webp"
           alt="" aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover"
           style={{ opacity: 0.35, filter: 'grayscale(80%) contrast(1.2)' }}
@@ -195,7 +195,7 @@ export default function LabelPage() {
           {/* Left — image */}
           <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-0 overflow-hidden">
             <img
-              src="/images/03-entertainment-label-artist-card.jpg.png"
+              src="/images/03-entertainment-label-artist-card.jpg.webp"
               alt="" aria-hidden="true"
               className="absolute inset-0 w-full h-full object-cover"
               style={{ filter: 'grayscale(70%) contrast(1.15)', opacity: 0.6 }}
